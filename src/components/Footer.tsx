@@ -1,6 +1,6 @@
 "use client";
 
-import { Linkedin, Mail, MapPin, Phone } from "lucide-react";
+import { Globe, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { content } from "@/constants/content";
@@ -60,6 +60,15 @@ export default function Footer() {
             <MapPin className="h-5 w-5 shrink-0" />
             <span className={`text-sm font-medium ${lang === "kr" ? "whitespace-pre-line md:whitespace-normal" : ""}`}>{copy.address}</span>
           </div>
+          <a
+            className="flex items-center gap-3 text-slate-600 transition-colors hover:text-primary dark:text-slate-300 dark:hover:text-primary"
+            href={copy.brandLink.href}
+            target="_blank"
+            rel="noopener"
+          >
+            <Globe className="h-5 w-5 shrink-0" />
+            <span className="text-sm font-medium">{copy.brandLink.label}</span>
+          </a>
         </div>
 
         <div className="flex flex-col gap-4 border-t border-slate-200 pt-8 dark:border-slate-800">
